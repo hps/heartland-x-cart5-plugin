@@ -3,7 +3,7 @@ Our current X-Cart Plugin can be found <a href="https://developer.globalpayments
 
 ## SecureSubmit X-Cart 5.2.x Payment Gateway
 
-This extension allows X-Cart 5.2.x to use the Global Payments Systems Gateway. All card data is tokenized using Global Payments SecureSubmit product.
+This extension allows X-Cart 5.2.x to use the Global Payments Gateway. All card data is tokenized using Global Payments SecureSubmit product.
 
 ## Installation
 
